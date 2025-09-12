@@ -1,0 +1,187 @@
+body{
+    background-color:aliceblue;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+header{
+    color: aliceblue;
+    background-color:cornflowerblue;
+    text-align: center;
+    font-family: sans-serif;
+    padding:1px;
+    width: 100vw;
+    height: fit-content;
+}
+
+main{
+    max-width: 600px;
+    margin: auto;
+}
+
+table{
+    border: 1px solid darkblue;
+    border-spacing: 0;
+    margin: 25px;
+    font-size: 15px;
+    box-shadow: 1px 3px 5px rgb(5,5,5,0.5);
+}
+
+th{
+    border: 1px solid darkblue;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 7px;
+    text-align: center;
+    color: aliceblue;
+    background-color: cornflowerblue;
+}
+
+td{
+    border: 2px solid darkblue;
+    padding: 5px;
+    text-align: center;
+}
+
+.heading{
+    width: 100%;
+    height: fit-content;
+    z-index: -1;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom: 3px solid black;
+    padding: 15px 0;
+    font-size: 25px;
+    color: aliceblue;
+    background-color:cornflowerblue;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.box{
+    border: 3px solid;
+    width: 500px;
+    height: 730px;
+    border-radius: 25px;
+    margin: 50px;
+    position: relative;
+    display: flex;
+    box-shadow: 1px 3px 5px rgb(50,50,50,10);
+}
+
+.infobox{
+    border: 3px solid;
+    color:cornflowerblue;
+    border-radius: 15px;
+    width: 200px;
+    text-align: justify;
+    font-size: 20px;
+    display: none;
+    background: azure;
+    padding: 5px;
+    position: absolute;
+    top:15px;
+    left:15px;
+    box-shadow: 1px 3px 5px rgb(5,5,5,100);
+    z-index: 1;
+}
+
+.area{
+    position: absolute;
+    width: 300px;
+    height: 600px;
+    top: 100px;
+    left: 120px;
+}
+
+.area-tengkorak{
+    width: 53px;
+    height: 75px;
+    position: absolute;
+    left:100px;
+}
+
+.area-rusuk{
+    width: 116px;
+    height: 110px;
+    position: absolute;
+    left:68px;
+    top:105px;
+}
+
+.area-kiri{
+    width: 53px;
+    height: 250px;
+    position: absolute;
+    top: 110px;
+    left:9px;   
+}
+
+.area-kanan{
+    width: 95px;
+    height: 255px;
+    position: absolute;
+    top: 110px;
+    left:190px;   
+}
+
+.area-kaki{
+    width: 111px;
+    height: 360px;
+    position: absolute;
+    left:70px;
+    top:240px;
+}
+
+.point{
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    color: white;
+    position: absolute;
+    top: 53px;
+    left:125px;
+    cursor:pointer;
+    background-color: rgb(100, 149, 237, 0.3)
+}
+
+.point:hover .infobox{
+    display: block;
+}
+
+.box-kerangka{
+    width: fit-content;
+    height: fit-content;
+    position: relative;
+    box-shadow: 1px 3px 5px rgb(5,5,5,0.5);
+}
+
+.box-bagian{
+    border: solid;
+    border-radius: 25px;
+    width: 900px;
+    height: fit-content;
+    float: left;
+    padding-bottom: 25px;
+    margin: 25px 100px;
+    box-shadow: 1px 3px 5px rgb(5,5,5,0.5);
+}
+
+.bagian-tulang{
+    margin:25px;
+    border: 2px solid;
+    border-radius: 10px;
+    float: left;
+    box-shadow: 1px 3px 5px rgb(5,5,5,0.5);
+}
+
+#number{
+    border-radius: 0;
+    height: 15px;
+    width: 15px;
+    padding-left:5px;
+    padding-bottom: 3px;
+    background-color: black;
+    box-shadow: 1px 3px 5px rgb(5,5,5,1);
+}
