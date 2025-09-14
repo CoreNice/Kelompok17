@@ -73,6 +73,7 @@ td{
 .infobox{
     border: 3px solid;
     color:cornflowerblue;
+    font-style: italic;
     border-radius: 15px;
     width: 200px;
     text-align: justify;
