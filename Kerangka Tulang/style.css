@@ -1,5 +1,5 @@
 body{
-    background-color:aliceblue;
+    background: url(images/lightbluebg.jpg);
     margin: 0;
     padding: 0;
     overflow-x: hidden;
@@ -7,12 +7,13 @@ body{
 
 header{
     color: aliceblue;
-    background-color:cornflowerblue;
+    background: linear-gradient(to right, #67e1ff, #c0c0f4);
     text-align: center;
     font-family: sans-serif;
     padding:1px;
     width: 100vw;
     height: fit-content;
+    border: 2px solid black;
 }
 
 main{
@@ -51,12 +52,12 @@ td{
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
     border-bottom: 3px solid black;
-    padding: 15px 0;
+    padding: 15px 0px;
     font-size: 25px;
     color: aliceblue;
-    background-color:cornflowerblue;
+    background-color:rgb(93, 181, 224);
     text-align: center;
-    font-family: sans-serif;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .box{
@@ -71,6 +72,7 @@ td{
 }
 
 .infobox{
+
     border: 3px solid;
     color:cornflowerblue;
     font-style: italic;
@@ -142,9 +144,9 @@ td{
     color: white;
     position: absolute;
     top: 53px;
-    left:125px;
+    left: 125px;
     cursor:pointer;
-    background-color: rgb(100, 149, 237, 0.3)
+    background-color: rgba(157, 160, 255, 0.848);
 }
 
 .point:hover .infobox{
@@ -159,6 +161,7 @@ td{
 }
 
 .box-bagian{
+    background: linear-gradient(to right, #67e1ff, #fbfbfd);
     border: solid;
     border-radius: 25px;
     width: 900px;
@@ -170,6 +173,7 @@ td{
 }
 
 .bagian-tulang{
+    background-color: white;
     margin:25px;
     border: 2px solid;
     border-radius: 10px;
